@@ -8,11 +8,12 @@ This is your page!
   import ArticleBody from '$lib/components/ArticleBody.svelte';
   import Image from '$lib/components/Image.svelte';
   import RelatedLinks from '$lib/components/RelatedLinks.svelte';
+  import ReadMore from '$lib/components/ReadMore.svelte';
 
   // Article metadata
-  let headline = 'Become a force for good. Join our next class.';
-  let byline = 'NYCity News Service';
-  let pubDate = '2026-01-31';
+  let headline = 'Dog poop data reveals New York City\'s crappiest block';
+  let byline = 'Liam Quigley, Gothamist Team';
+  let pubDate = '2026-02-19';
 
   // Related stories
   const relatedStories = [
@@ -49,53 +50,27 @@ This is your page!
   <!-- Article Body: The main story text with proper typography -->
   <ArticleBody>
     <p>
-      At the Craig Newmark Graduate School of Journalism at the City University of New York, change is in our DNA. That comes of being born in 2006, as the digital revolution was transforming our profession in ways none of us could have imagined.
+    A revolting reality has emerged as the snow from January’s storm melts away: New York City's dog owners don’t scoop their pets' poop from the sidewalks.
     </p>
-
     <p>
-      We fashioned a school to teach the latest storytelling, entrepreneurial, and technological skills alongside reporting, writing, and ethics. Beyond that, we’ve crafted a culture that spurns complacency, that isn’t afraid to pivot before the ground under us shifts.
+Sidewalks throughout the five boroughs resemble a dog run that’s been neglected for weeks. For reasons known only to irresponsible dog owners, the below-freezing stretch of cold weather was accompanied by a total breakdown in canine cleanup.
     </p>
-
     <p>
-      Our mission is to serve the public interest – by training new journalists from varied economic, racial, and cultural backgrounds who will bring much-needed diversity to newsrooms, by helping mid-career journalists retool their skills, and by partnering with other media organizations to find new paths to excellence.
+A review of 311 data confirms the obvious: New Yorkers are fed up with the brown minefields.
     </p>
-
     <p>
-      Our low tuition rates, along with the added backing of private donors, allow candidates for our master’s degrees in journalism and engagement journalism to receive a world-class education at an affordable price. We also offer a unique bilingual master’s in journalism for students fluent in English and Spanish.
-    </p>
+New Yorkers lodged just under 1,000 complaints about dog waste on city streets and sidewalks this year, an 81% increase from the same period in 2025. On Feb. 11 alone, people filed 77 complaints about dog waste.
+  </p>
+<ReadMore title="About this data">
+  <p>
+    The data was found on NYC Open Data and analyzed by the Gothamist Team.
+  </p>
+</ReadMore>
 
-    <p>
-      Our three media centers provide research, training, thought leadership, industry meet-ups, and financial support for quality journalistic work.
-    </p>
+    </ArticleBody>
+  
+  </div>
 
-    <p>
-      We also offer a robust professional education program through regular evening and weekend workshops. And we support in-depth reporting projects of professional journalists through fellowship grants.
-    </p>
+ 
 
-    <p>
-      Classes are led by accomplished full-time faculty and adjuncts, who tap their networks to help students and graduates find internships, freelance opportunities and — the ultimate prize — jobs.
-    </p>
 
-    <p>
-      At a time when our profession is reeling from financial pressures and lack of trust, the Newmark Graduate School of Journalism is committed to producing the next generation of skilled, ethically minded, and diverse journalists.
-    </p>
-
-    <p>
-      We invite you to be part of our world.
-    </p>
-  </ArticleBody>
-
-  <!-- Related Stories: Links to other articles -->
-  <RelatedLinks
-    title="Related Stories"
-    links={relatedStories}
-  />
-
-</div>
-
-<style>
-  /* Styles here only apply to this page */
-  .container {
-    padding: var(--spacing-lg) var(--spacing-md);
-  }
-</style>
