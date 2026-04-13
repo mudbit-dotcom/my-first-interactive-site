@@ -1,15 +1,15 @@
 <script>
-  let { title, children } = $props();
-  let isExpanded = $state(false);
+  export let title;
+  let isExpanded = false;
 </script>
 
 <div class="read-more">
-  <button onclick={() => isExpanded = !isExpanded}>
+  <button on:click={() => isExpanded = !isExpanded}>
     {isExpanded ? '▼' : '▶'} {title}
   </button>
   {#if isExpanded}
     <div class="content">
-      {@render children()}
+      <slot />
     </div>
   {/if}
 </div>
